@@ -72,6 +72,8 @@ Now create a new survey by clicking `New Survey`. This will give you a few field
 - `postlink` the users are redirected to this link automatically after they finish all four sets.
 - `force` if you want _all_ the users to have a certain condition, you can set that here. Otherwise, leaving it on `Random Choice` will give even cell sized random conditions to all participants.
 
+> If you leave `prelink` or `postlink` blank, the user won't redirect, but all other survey features will still work. If you don't want to have a pre-survey test, for example, you can leave the `prelink` blank. If you don't want to use external surveys at all, leave both blank!
+
 ![New Survey](https://github.com/the-mikedavis/mole/blob/master/images/new_survey.png)
 
 Once users do the survey, you'll be able to see their scores in the page for that survey.
