@@ -1,4 +1,4 @@
-Mole's survey feature is designed for compatibility with Qualtrics, but in theory, should be usable with any sort of survey site. Mole passes on each user's condition number and username to the survey site so that CSV's of gameplay can be combined with survey data.
+Mole's survey feature is designed for compatibility with Qualtrics, but in theory, should be usable with any sort of survey site. Mole passes on each user's condition number and username to the survey site so that CSVs of gameplay can be combined with survey data.
 
 _This page will describe how to create surveys in Mole and in Qualtrics that work together._
 
